@@ -87,7 +87,9 @@ Almacena fecha de ingreso, descripción, costo, estado, observaciones y `vehicul
 - **Cliente 1:N Vehículo:** un cliente puede tener varios vehículos; cada vehículo pertenece a un cliente.
 - **Vehículo 1:N Reparación:** un vehículo puede tener varias reparaciones; cada reparación corresponde a un vehículo.
 
-Diagrama: [`docs/modelo-datos.png`](docs/modelo-datos.png).
+
+## Modelo de datos
+![Diagrama del modelo de datos](./docs/modelo-datos.png)
 
 ---
 
@@ -118,8 +120,6 @@ Las siguientes imágenes muestran las principales funcionalidades de la aplicaci
 ### Documentación Swagger
 
 ![Swagger](docs/capturas/swagger.png)
-
-> Guarda las capturas dentro de `docs/capturas/` utilizando los nombres indicados. GitHub mostrará las imágenes cuando existan en las rutas correspondientes.
 
 ---
 
@@ -205,7 +205,7 @@ Mantén esta terminal abierta mientras utilizas el cliente Java.
 3. Busca y selecciona la carpeta `cliente`.
 4. Espera a que NetBeans reconozca el proyecto Maven y descargue las dependencias declaradas en `pom.xml`.
 5. Ubica la clase principal `Main.java`.
-6. Ejecuta el proyecto desde NetBeans.
+6. Ejecuta el proyecto desde NetBeans con Shift + F6.
 
 Si NetBeans solicita la clase principal, selecciona:
 
