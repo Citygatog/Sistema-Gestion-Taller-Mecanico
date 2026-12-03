@@ -265,6 +265,6 @@ El cliente de escritorio utiliza el patrón Modelo-Vista-Controlador (MVC), junt
 - **repository:** implementa las operaciones CRUD y utiliza la interfaz genérica `CrudRepository<T>`.
 - **config:** contiene `ApiClient`, encargado de enviar las solicitudes HTTP a FastAPI.
 
-Diagrama: [`docs/diagrama-clases.png`](docs/diagrama-clases.png).
+![Diagrama de clases](./docs/diagrama-clases.png)
 
 ---
